@@ -1,0 +1,5771 @@
+{
+  "nodes": [
+    {
+      "id": "2601.10715v1",
+      "title": "DInf-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids"
+    },
+    {
+      "id": "2601.10708v1",
+      "title": "High-accuracy and dimension-free sampling with diffusions"
+    },
+    {
+      "id": "2601.10707v1",
+      "title": "See Less, Drive Better: Generalizable End-to-End Autonomous Driving via Foundation Models Stochastic Patch Selection"
+    },
+    {
+      "id": "2601.10705v1",
+      "title": "Distributed Perceptron under Bounded Staleness, Partial Participation, and Noisy Communication"
+    },
+    {
+      "id": "2601.10701v1",
+      "title": "Communication-Efficient and Privacy-Adaptable Mechanism -- a Federated Learning Scheme with Convergence Analysis"
+    },
+    {
+      "id": "2601.10690v1",
+      "title": "Data-driven stochastic reduced-order modeling of parametrized dynamical systems"
+    },
+    {
+      "id": "2601.10684v1",
+      "title": "On the origin of neural scaling laws: from random graphs to natural language"
+    },
+    {
+      "id": "2601.10679v1",
+      "title": "Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models"
+    },
+    {
+      "id": "2601.10673v1",
+      "title": "Single-Stage Huffman Encoder for ML Compression"
+    },
+    {
+      "id": "2601.10657v1",
+      "title": "PACEvolve: Enabling Long-Horizon Progress-Aware Consistent Evolution"
+    },
+    {
+      "id": "2601.10641v1",
+      "title": "Adjusted Similarity Measures and a Violation of Expectations"
+    },
+    {
+      "id": "2601.10639v1",
+      "title": "STEM: Scaling Transformers with Embedding Modules"
+    },
+    {
+      "id": "2601.10630v1",
+      "title": "Classification Imbalance as Transfer Learning"
+    },
+    {
+      "id": "2601.10628v1",
+      "title": "Parametric RDT approach to computational gap of symmetric binary perceptron"
+    },
+    {
+      "id": "2601.10600v1",
+      "title": "Procedural Fairness in Multi-Agent Bandits"
+    },
+    {
+      "id": "2601.10591v1",
+      "title": "ProbFM: Probabilistic Time Series Foundation Model with Uncertainty Decomposition"
+    },
+    {
+      "id": "2601.10588v1",
+      "title": "Searching for Quantum Effects in the Brain: A Bell-Type Test for Nonclassical Latent Representations in Autoencoders"
+    },
+    {
+      "id": "2601.10583v1",
+      "title": "Combinatorial Optimization Augmented Machine Learning"
+    },
+    {
+      "id": "2601.10567v1",
+      "title": "Generative AI collective behavior needs an interactionist paradigm"
+    },
+    {
+      "id": "2601.10566v1",
+      "title": "Representation-Aware Unlearning via Activation Signatures: From Suppression to Knowledge-Signature Erasure"
+    },
+    {
+      "id": "2601.10563v1",
+      "title": "Kolmogorov Arnold Networks and Multi-Layer Perceptrons: A Paradigm Shift in Neural Modelling"
+    },
+    {
+      "id": "2601.10562v1",
+      "title": "Process-Guided Concept Bottleneck Model"
+    },
+    {
+      "id": "2601.10541v1",
+      "title": "Mixtures of Transparent Local Models"
+    },
+    {
+      "id": "2601.10536v1",
+      "title": "CoGen: Creation of Reusable UI Components in Figma via Textual Commands"
+    },
+    {
+      "id": "2601.10531v1",
+      "title": "Coarsening Causal DAG Models"
+    },
+    {
+      "id": "2601.10527v1",
+      "title": "A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Doubao 1.8, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5"
+    },
+    {
+      "id": "2601.10519v1",
+      "title": "Transformer-Based Cognitive Radio: Adaptive Modulation Strategies Using Transformer Models"
+    },
+    {
+      "id": "2601.10512v1",
+      "title": "SatMap: Revisiting Satellite Maps as Prior for Online HD Map Construction"
+    },
+    {
+      "id": "2601.10498v1",
+      "title": "Projected Microbatch Accumulation yields reference-free proximal policy updates for reinforcement learning"
+    },
+    {
+      "id": "2601.10494v1",
+      "title": "CROCS: A Two-Stage Clustering Framework for Behaviour-Centric Consumer Segmentation with Smart Meter Data"
+    },
+    {
+      "id": "2601.10491v1",
+      "title": "Communication-Efficient Federated Learning by Exploiting Spatio-Temporal Correlations of Gradients"
+    },
+    {
+      "id": "2601.10479v1",
+      "title": "H-EFT-VA: An Effective-Field-Theory Variational Ansatz with Provable Barren Plateau Avoidance"
+    },
+    {
+      "id": "2601.10471v1",
+      "title": "DeFlow: Decoupling Manifold Modeling and Value Maximization for Offline Policy Extraction"
+    },
+    {
+      "id": "2601.10460v1",
+      "title": "Contextual StereoSet: Stress-Testing Bias Alignment Robustness in Large Language Models"
+    },
+    {
+      "id": "2601.10458v1",
+      "title": "LangLasso: Interactive Cluster Descriptions through LLM Explanation"
+    },
+    {
+      "id": "2601.10453v1",
+      "title": "Stable Differentiable Modal Synthesis for Learning Nonlinear Dynamics"
+    },
+    {
+      "id": "2601.10440v1",
+      "title": "AgentGuardian: Learning Access Control Policies to Govern AI Agent Behavior"
+    },
+    {
+      "id": "2601.10418v1",
+      "title": "Reinforcement Learning with Multi-Step Lookahead Information Via Adaptive Batching"
+    },
+    {
+      "id": "2601.10407v1",
+      "title": "CS-GBA: A Critical Sample-based Gradient-guided Backdoor Attack for Offline Reinforcement Learning"
+    },
+    {
+      "id": "2601.10403v1",
+      "title": "Discrete Feynman-Kac Correctors"
+    },
+    {
+      "id": "2601.10358v1",
+      "title": "PLGC: Pseudo-Labeled Graph Condensation"
+    },
+    {
+      "id": "2601.10356v1",
+      "title": "EvoMorph: Counterfactual Explanations for Continuous Time-Series Extrinsic Regression Applied to Photoplethysmography"
+    },
+    {
+      "id": "2601.10349v1",
+      "title": "SuS: Strategy-aware Surprise for Intrinsic Exploration"
+    },
+    {
+      "id": "2601.10348v1",
+      "title": "Training-Trajectory-Aware Token Selection"
+    },
+    {
+      "id": "2601.10334v1",
+      "title": "An analytic theory of convolutional neural network inverse problems solvers"
+    },
+    {
+      "id": "2601.10328v1",
+      "title": "Meta Dynamic Graph for Traffic Flow Prediction"
+    },
+    {
+      "id": "2601.10321v1",
+      "title": "An Efficient Long-Context Ranking Architecture With Calibrated LLM Distillation: Application to Person-Job Fit"
+    },
+    {
+      "id": "2601.10312v1",
+      "title": "We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification"
+    },
+    {
+      "id": "2601.10282v1",
+      "title": "SPIKE: Sparse Koopman Regularization for Physics-Informed Neural Networks"
+    },
+    {
+      "id": "2601.10274v1",
+      "title": "Queueing-Aware Optimization of Reasoning Tokens for Accuracy-Latency Trade-offs in LLM Servers"
+    },
+    {
+      "id": "2601.10712v1",
+      "title": "MatchTIR: Fine-Grained Supervision for Tool-Integrated Reasoning via Bipartite Matching"
+    },
+    {
+      "id": "2601.10702v1",
+      "title": "Grounding Agent Memory in Contextual Intent"
+    },
+    {
+      "id": "2601.10700v1",
+      "title": "LIBERTy: A Causal Framework for Benchmarking Concept-Based Explanations of LLMs with Structural Counterfactuals"
+    },
+    {
+      "id": "2601.10696v1",
+      "title": "The Impact of Generative AI on Architectural Conceptual Design: Performance, Creative Self-Efficacy and Cognitive Load"
+    },
+    {
+      "id": "2601.10681v1",
+      "title": "Structure and Diversity Aware Context Bubble Construction for Enterprise Retrieval Augmented Systems"
+    },
+    {
+      "id": "2601.10651v1",
+      "title": "Multi-Property Synthesis"
+    },
+    {
+      "id": "2601.10611v1",
+      "title": "Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding"
+    },
+    {
+      "id": "2601.10587v1",
+      "title": "Adversarial Evasion Attacks on Computer Vision using SHAP Values"
+    },
+    {
+      "id": "2601.10581v1",
+      "title": "From Single to Multi-Agent Reasoning: Advancing GeneGPT for Genomics QA"
+    },
+    {
+      "id": "2601.10560v1",
+      "title": "Learning Latency-Aware Orchestration for Parallel Multi-Agent Systems"
+    },
+    {
+      "id": "2601.10543v1",
+      "title": "Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing"
+    },
+    {
+      "id": "2601.10524v1",
+      "title": "Diagnosing Generalization Failures in Fine-Tuned LLMs: A Cross-Architectural Study on Phishing Detection"
+    },
+    {
+      "id": "2601.10520v1",
+      "title": "Breaking Up with Normatively Monolithic Agency with GRACE: A Reason-Based Neuro-Symbolic Architecture for Safe and Ethical AI Alignment"
+    },
+    {
+      "id": "2601.10511v1",
+      "title": "Scalable Algorithms for Approximate DNF Model Counting"
+    },
+    {
+      "id": "2601.10496v1",
+      "title": "Model See, Model Do? Exposure-Aware Evaluation of Bug-vs-Fix Preference in Code LLMs"
+    },
+    {
+      "id": "2601.10485v1",
+      "title": "Panning for Gold: Expanding Domain-Specific Knowledge Graphs with General Knowledge"
+    },
+    {
+      "id": "2601.10477v1",
+      "title": "Urban Socio-Semantic Segmentation with Vision-Language Reasoning"
+    },
+    {
+      "id": "2601.10462v1",
+      "title": "ChartComplete: A Taxonomy-based Inclusive Chart Dataset"
+    },
+    {
+      "id": "2601.10457v1",
+      "title": "NSR-Boost: A Neuro-Symbolic Residual Boosting Framework for Industrial Legacy Models"
+    },
+    {
+      "id": "2601.10436v1",
+      "title": "Development of Ontological Knowledge Bases by Leveraging Large Language Models"
+    },
+    {
+      "id": "2601.10421v1",
+      "title": "Are Language Models Models?"
+    },
+    {
+      "id": "2601.10416v1",
+      "title": "LLMdoctor: Token-Level Flow-Guided Preference Optimization for Efficient Test-Time Alignment of Large Language Models"
+    },
+    {
+      "id": "2601.10413v1",
+      "title": "LADFA: A Framework of Using Large Language Models and Retrieval-Augmented Generation for Personal Data Flow Analysis in Privacy Policies"
+    },
+    {
+      "id": "2601.10406v1",
+      "title": "ErrEval: Error-Aware Evaluation for Question Generation through Explicit Diagnostics"
+    },
+    {
+      "id": "2601.10402v1",
+      "title": "Toward Ultra-Long-Horizon Agentic Science: Cognitive Accumulation for Machine Learning Engineering"
+    },
+    {
+      "id": "2601.10398v1",
+      "title": "LatentRefusal: Latent-Signal Refusal for Unanswerable Text-to-SQL Queries"
+    },
+    {
+      "id": "2601.10386v1",
+      "title": "Handling Missing Modalities in Multimodal Survival Prediction for Non-Small Cell Lung Cancer"
+    },
+    {
+      "id": "2601.10378v1",
+      "title": "Global Context Compression with Interleaved Vision-Text Transformation"
+    },
+    {
+      "id": "2601.10373v1",
+      "title": "Towards Efficient Low-rate Image Compression with Frequency-aware Diffusion Prior Refinement"
+    },
+    {
+      "id": "2601.10343v1",
+      "title": "OctoBench: Benchmarking Scaffold-Aware Instruction Following in Repository-Grounded Agentic Coding"
+    },
+    {
+      "id": "2601.10342v1",
+      "title": "C-GRASP: Clinically-Grounded Reasoning for Affective Signal Processing"
+    },
+    {
+      "id": "2601.10338v1",
+      "title": "Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale"
+    },
+    {
+      "id": "2601.10306v1",
+      "title": "Evidence-Augmented Policy Optimization with Reward Co-Evolution for Long-Context Reasoning"
+    },
+    {
+      "id": "2601.10305v1",
+      "title": "DanQing: An Up-to-Date Large-Scale Chinese Vision-Language Pre-training Dataset"
+    },
+    {
+      "id": "2601.10272v1",
+      "title": "MoST: Mixing Speech and Text with Modality-Aware Mixture of Experts"
+    },
+    {
+      "id": "2601.10716v1",
+      "title": "WildRayZer: Self-supervised Large View Synthesis in Dynamic Environments"
+    },
+    {
+      "id": "2601.10714v1",
+      "title": "Alterbute: Editing Intrinsic Attributes of Objects in Images"
+    },
+    {
+      "id": "2601.10710v1",
+      "title": "From One-to-One to Many-to-Many: Dynamic Cross-Layer Injection for Deep Vision-Language Fusion"
+    },
+    {
+      "id": "2601.10649v1",
+      "title": "CURVE: A Benchmark for Cultural and Multilingual Long Video Reasoning"
+    },
+    {
+      "id": "2601.10632v1",
+      "title": "CoMoVi: Co-Generation of 3D Human Motions and Realistic Videos"
+    },
+    {
+      "id": "2601.10607v1",
+      "title": "Multi-Objective Pareto-Front Optimization for Efficient Adaptive VVC Streaming"
+    },
+    {
+      "id": "2601.10606v1",
+      "title": "RSATalker: Realistic Socially-Aware Talking Head Generation for Multi-Turn Conversation"
+    },
+    {
+      "id": "2601.10592v1",
+      "title": "Action100M: A Large-scale Video Action Dataset"
+    },
+    {
+      "id": "2601.10577v1",
+      "title": "Jordan-Segmentable Masks: A Topology-Aware definition for characterizing Binary Image Segmentation"
+    },
+    {
+      "id": "2601.10554v1",
+      "title": "DeepUrban: Interaction-Aware Trajectory Prediction and Planning for Automated Driving by Aerial Imagery"
+    },
+    {
+      "id": "2601.10553v1",
+      "title": "Inference-time Physics Alignment of Video Generative Models with Latent World Models"
+    },
+    {
+      "id": "2601.10551v1",
+      "title": "Unleashing the Capabilities of Large Vision-Language Models for Intelligent Perception of Roadside Infrastructure"
+    },
+    {
+      "id": "2601.10537v1",
+      "title": "Enhancing the quality of gauge images captured in smoke and haze scenes through deep learning"
+    },
+    {
+      "id": "2601.10535v1",
+      "title": "SVII-3D: Advancing Roadside Infrastructure Inventory with Decimeter-level 3D Localization and Comprehension from Sparse Street Imagery"
+    },
+    {
+      "id": "2601.10521v1",
+      "title": "BikeActions: An Open Platform and Benchmark for Cyclist-Centric VRU Action Recognition"
+    }
+  ],
+  "edges": [
+    {
+      "source": "2601.10524v1",
+      "target": "2402.13175",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2305.14314",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2402.16968",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2206.02443",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2409.18382",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2601.10524",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2504.19856",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10524v1",
+      "target": "2211.00593",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2511.20857",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2506.16499",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2512.02556",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2310.08560",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2503.24047",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2601.10402",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10402v1",
+      "target": "2410.07095",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2210.08473",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2108.01073",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2307.01952",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2406.01300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2601.10714",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2308.06721",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2303.08774",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2208.01626",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2303.09522",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2408.00714",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2304.07193",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2312.11805",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2204.06125",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10714v1",
+      "target": "2207.12598",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10491v1",
+      "target": "2306.11250",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10491v1",
+      "target": "2601.10491",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10491v1",
+      "target": "1812.04754",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10641v1",
+      "target": "2601.10641",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10641v1",
+      "target": "2407.11371",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2503.14434",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2601.10457",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2505.18602",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2506.04282",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2506.13131",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2305.16291",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10457v1",
+      "target": "2506.20357",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10386v1",
+      "target": "2601.10386",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2004.07219",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2005.01643",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "1312.5602",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2105.00579",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2110.06169",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2601.10407",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2402.09695",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "1511.05952",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2505.17248",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "1702.02284",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "1509.02971",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "2410.13995",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "1905.10615",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10407v1",
+      "target": "1912.02771",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10342v1",
+      "target": "2601.10342",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2401.03065",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2310.18362",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "1806.01246",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2404.14296",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2306.12983",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2402.02047",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2501.11223",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2308.10620",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2310.06714",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2601.10496",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2212.02684",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2504.15585",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2402.19173",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10496v1",
+      "target": "2406.12513",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10453v1",
+      "target": "1412.6980",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10453v1",
+      "target": "2601.10453",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2410.17434",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2211.07173",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2304.11277",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2407.21783",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2508.18265",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2504.13180",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "1710.07300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2409.12191",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2504.15376",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2311.12793",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2510.12798",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2407.10671",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2509.01563",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2505.14640",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2509.23746",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2003.09003",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2501.03675",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2505.09990",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2110.14168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2601.10611",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2508.05221",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2403.05530",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "1803.05457",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2407.07726",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2511.16719",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2509.18154",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2508.05630",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2308.00692",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2506.05336",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2508.07917",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2502.14786",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2503.19786",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2501.04001",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2010.00263",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2507.06261",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2511.21631",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "1904.09751",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2405.08813",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2411.10867",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2407.15841",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "1705.06950",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2108.07732",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2507.01006",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2505.12081",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "1910.01442",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2501.00574",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10611v1",
+      "target": "2510.03342",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10328v1",
+      "target": "1607.08022",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10328v1",
+      "target": "1409.2329",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10328v1",
+      "target": "2601.10328",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10328v1",
+      "target": "2510.04908",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "2601.08763",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "2501.17842",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "2601.10349",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "1807.03748",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "1810.12894",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "1504.04909",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10349v1",
+      "target": "2306.11885",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2506.13061",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2511.04844",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2406.08929",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2306.09251",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2504.05300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2405.14861",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2410.13738",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2410.04760",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "1812.06243",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2305.16860",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2410.09046",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2510.27562",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2403.03852",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2506.24042",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2308.12240",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2512.24152",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2601.10708",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2501.12982",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2410.18784",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2404.18869",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2409.18959",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2408.02320",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2406.00924",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2208.14699",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2311.13745",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10708v1",
+      "target": "2404.07771",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2506.09985",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2509.02722",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2209.06794",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2504.13180",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2406.09455",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2504.05299",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2410.03051",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2506.22355",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2407.00634",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2506.13691",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2506.04363",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2503.20523",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2407.07726",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2405.00485",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2508.10925",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2512.24497",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2501.03575",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2502.14786",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2507.09404",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2512.10942",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "1705.06950",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2405.15613",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2509.20354",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2408.02629",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2406.08478",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2411.08380",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2504.13181",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10592v1",
+      "target": "2601.10592",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10519v1",
+      "target": "1706.03762",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10519v1",
+      "target": "2102.01743",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10519v1",
+      "target": "2601.10519",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10519v1",
+      "target": "2005.14165",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10519v1",
+      "target": "1412.6980",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10639v1",
+      "target": "2601.10639",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10639v1",
+      "target": "2202.05262",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10639v1",
+      "target": "1803.05457",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10639v1",
+      "target": "2110.14168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2503.11701",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2402.06147",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2407.16216",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2404.04475",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2410.15595",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2505.06274",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2312.09244",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2502.01968",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2412.02685",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2408.15339",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2506.14574",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2305.18290",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2311.10702",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2504.13134",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2408.13518",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2411.08733",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2410.04070",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2405.19262",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2503.02832",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2410.05102",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2502.08922",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2502.11681",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2410.08193",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2203.02155",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2407.04185",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2404.18922",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2409.19024",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2204.05862",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2503.07426",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2402.01694",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2601.10416",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10416v1",
+      "target": "2506.04118",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "2105.04289",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "2601.10562",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "2306.01574",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "2205.15480",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "2208.04284",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "1608.03983",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10562v1",
+      "target": "2304.06129",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2509.19406",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2410.16032",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "1810.12488",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "1412.69801",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2601.10312",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2310.06625",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "1908.01091",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2211.14730",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2405.14616",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "1902.10486",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2507.04600",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "1904.07734",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10312v1",
+      "target": "2210.02186",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10306v1",
+      "target": "2511.22570",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10306v1",
+      "target": "2410.21276",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10306v1",
+      "target": "2601.10306",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "2104.07567",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "1905.13164",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "2312.10997",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "1803.10357",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "1910.11411",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "1409.0473",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "2010.10566",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10681v1",
+      "target": "1508.04025",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10406v1",
+      "target": "2601.10406",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10406v1",
+      "target": "2412.13663",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10406v1",
+      "target": "2303.08774",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10406v1",
+      "target": "2302.13971",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10406v1",
+      "target": "1907.11692",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2309.17425",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2309.16671",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2111.02114",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2510.18795",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2408.13257",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "1612.03651",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2510.13515",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2211.01335",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2203.11480",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2111.09734",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2502.14786",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2401.11944",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "1711.05101",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2507.22062",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2510.10921",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2111.11431",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2501.00321",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10305v1",
+      "target": "2601.10305",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10673v1",
+      "target": "2601.10673",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "1811.10959",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "1907.04931",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "2011.00050",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "2312.14439",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "2601.10358",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "1609.02907",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "2006.05929",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "1911.05371",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "1708.00489",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "2407.00615",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10358v1",
+      "target": "2206.13697",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10494v1",
+      "target": "2601.10494",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2508.18265",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2510.14528",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2512.02498",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2409.18839",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2004.05150",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2506.03569",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "1805.08661",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2403.00231",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2510.18234",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2110.14168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2508.11737",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2509.18154",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2103.03874",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2502.14786",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2511.21631",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2512.04550",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2511.15244",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2507.01006",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10378v1",
+      "target": "2601.10378",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10498v1",
+      "target": "1707.06347",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10498v1",
+      "target": "2302.01941",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10498v1",
+      "target": "2402.03300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10498v1",
+      "target": "2507.18071",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10498v1",
+      "target": "2601.10498",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2412.03603",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2506.19840",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2510.20888",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.17404",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2512.18814",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2405.17013",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2512.08358",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2503.20644",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2307.04725",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2506.19851",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2512.03918",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2506.09984",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2509.08519",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2210.02747",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2412.15115",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2209.14916",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2503.04666",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2412.13111",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2311.15127",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2507.21045",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2506.08797",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2410.10306",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.08588",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2510.26794",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2510.03909",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2201.02610",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2411.13503",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2502.02492",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2503.18950",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2504.10825",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2509.24817",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2504.21855",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2505.22046",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2506.14428",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.07863",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.09454",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2503.20314",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2502.03207",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2502.04847",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2506.10568",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2408.06072",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2406.19680",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2509.14055",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.05091",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2501.03575",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2601.01222",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2503.07598",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2505.20255",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2504.04126",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2510.07310",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.09858",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2512.13840",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2309.03453",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2508.09383",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2205.15868",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2505.15800",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2507.19850",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2510.16258",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2410.03311",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2504.14899",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2503.21755",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2512.23464",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2601.10632",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2504.14977",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2510.07723",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10632v1",
+      "target": "2409.06202",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10485v1",
+      "target": "2507.14475",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10485v1",
+      "target": "1909.03193",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10485v1",
+      "target": "2407.02862",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10485v1",
+      "target": "2601.10485",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10338v1",
+      "target": "2601.10338",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10338v1",
+      "target": "2506.13538",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10338v1",
+      "target": "2510.26328",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10338v1",
+      "target": "2411.07479",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10338v1",
+      "target": "2503.04292",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2307.01142",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2001.05308",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2303.13055",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2205.10713",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2306.06233",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "1910.08930",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2601.10536",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2310.15455",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2110.07775",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10536v1",
+      "target": "2301.00987",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2210.16859",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2407.21783",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2601.10684",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2406.12907",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2505.10465",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2412.15115",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2407.10671",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2010.14701",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2203.15556",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2001.08361",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2401.04088",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2204.02311",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2102.06701",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2304.03208",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2511.23239",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2504.19983",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2405.19327",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "1712.00409",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2405.04434",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10684v1",
+      "target": "2507.17702",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2509.13761",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2511.12159",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2601.10712",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2509.18314",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2507.18071",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2509.01055",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2507.19849",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2508.19201",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2508.10293",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2504.03160",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2503.23383",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2510.14967",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2504.11536",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2508.08791",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2505.20732",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2507.21836",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2505.00024",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2402.03300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10712v1",
+      "target": "2509.02479",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2212.08073",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2601.10520",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2312.01818",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2404.10271",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2504.21848",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2505.10468",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "1606.06565",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2506.01463",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10520v1",
+      "target": "2405.06624",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2406.04329",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2011.13456",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2601.10403",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2407.10671",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2410.08134",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2308.06571",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2503.02819",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2502.08696",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2412.17780",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2410.03601",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2506.05668",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2502.06601",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2505.17741",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2506.16471",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2308.03686",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2406.01572",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2209.14734",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2309.12288",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2501.12948",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2402.18567",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2108.07732",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2406.07524",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2501.06158",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2412.01951",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10403v1",
+      "target": "2502.09992",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10541v1",
+      "target": "2303.04437",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10541v1",
+      "target": "2601.10541",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10541v1",
+      "target": "1707.01154",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10541v1",
+      "target": "2406.12803",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10541v1",
+      "target": "1412.6980",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10541v1",
+      "target": "1611.01437",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10334v1",
+      "target": "1811.05910",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10334v1",
+      "target": "2010.11929",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10334v1",
+      "target": "1901.06523",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10334v1",
+      "target": "1708.07747",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10334v1",
+      "target": "2601.10334",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2404.04108",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2404.14991",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2201.05910",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2303.08774",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2404.18416",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2306.06031",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2305.04676",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2302.13971",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2306.16092",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2303.17564",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10436v1",
+      "target": "2312.11805",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2307.09288",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2407.21783",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2502.13923",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2312.06674",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2311.03079",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2407.10671",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2601.10543",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2301.08745",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2412.19437",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2502.16776",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2110.14168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2310.06987",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2305.13860",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2309.00614",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2009.06807",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10543v1",
+      "target": "2406.12793",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10630v1",
+      "target": "2502.11323",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10630v1",
+      "target": "2412.09364",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10630v1",
+      "target": "2510.26046",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10630v1",
+      "target": "2510.20472",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10630v1",
+      "target": "2601.10630",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10630v1",
+      "target": "2406.03628",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10651v1",
+      "target": "2601.10651",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2407.21783",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2212.08902",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2503.01917",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2207.05221",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2304.13734",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2310.01405",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2601.10398",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "1806.03822",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2208.13629",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2408.05109",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2502.02013",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2406.15927",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2311.05232",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2401.13275",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2303.08896",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2008.08478",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2410.11076",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2402.07927",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2402.03744",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2409.17504",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10398v1",
+      "target": "2406.19073",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2503.07168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2409.02415",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2409.10063",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2409.18737",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2206.04584",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2601.10512",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10512v1",
+      "target": "2112.11790",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2311.09835",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2411.15594",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2404.04475",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2107.03374",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2507.02833",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2508.06471",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2502.08745",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2311.07911",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2312.11805",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2506.13585",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2303.10475",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2601.10343",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2504.13914",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2505.16944",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2404.00599",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2306.05685",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2401.03601",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2310.06770",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2507.20534",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2406.11612",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2108.07732",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2504.21205",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10343v1",
+      "target": "2306.03091",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2503.11848",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2410.06656",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2505.04757",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2407.17200",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2403.14606",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2601.10583",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2402.04463",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2505.13564",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10583v1",
+      "target": "2505.14240",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10471v1",
+      "target": "2511.13035",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10471v1",
+      "target": "2505.22866",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10471v1",
+      "target": "2601.10471",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10471v1",
+      "target": "2509.06863",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10715v1",
+      "target": "2102.02617",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10715v1",
+      "target": "2601.10715",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10715v1",
+      "target": "2211.08064",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10701v1",
+      "target": "1908.07873",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10701v1",
+      "target": "2601.10701",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10701v1",
+      "target": "2001.02610",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10701v1",
+      "target": "1712.01887",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10701v1",
+      "target": "2312.07060",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10701v1",
+      "target": "2501.12046",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10591v1",
+      "target": "2310.03589",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10591v1",
+      "target": "2601.10591",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10591v1",
+      "target": "2002.05202",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10591v1",
+      "target": "2407.07874",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10591v1",
+      "target": "2310.08278",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10511v1",
+      "target": "2601.10511",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10479v1",
+      "target": "2601.10479",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10479v1",
+      "target": "1811.04968",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "1908.04319",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2407.21783",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "1707.06347",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2309.16609",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2205.05638",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2503.22166",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2106.09685",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2310.06825",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2404.05868",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2506.09227",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2408.06223",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2305.18290",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2406.12329",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2401.02954",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2404.15255",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2505.15214",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2402.15159",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "1803.05457",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2202.05262",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2503.00177",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2601.10566",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2410.07163",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2310.02238",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2502.11190",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2508.05469",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2307.03941",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10566v1",
+      "target": "2407.06460",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10588v1",
+      "target": "2201.03898",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10588v1",
+      "target": "1511.05644",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10588v1",
+      "target": "2601.10588",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10537v1",
+      "target": "2601.10537",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10710v1",
+      "target": "2601.10710",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2501.04519",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2412.06769",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2107.03374",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2506.21734",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2509.25239",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2509.26522",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2510.09782",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2511.08653",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2502.04667",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2503.09567",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "1911.01547",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2510.00355",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2501.19201",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2512.21711",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "1603.08983",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2506.19143",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2510.10494",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2512.24601",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2506.14245",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2509.26314",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2501.12948",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2510.04871",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2601.10679",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "1807.03819",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2507.22928",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10679v1",
+      "target": "2505.07859",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2508.02110",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2506.18019",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2312.06674",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2504.11703",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2503.18813",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2502.08966",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2406.02630",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2401.10019",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2506.05739",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2508.01249",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2507.21170",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2601.10440",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2505.03574",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2506.07564",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2506.12104",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2504.00441",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2409.03793",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2409.19091",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2503.22738",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2505.23643",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2211.09527",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10440v1",
+      "target": "2311.10538",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10607v1",
+      "target": "2601.10607",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10607v1",
+      "target": "2406.02302",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10531v1",
+      "target": "2211.14897",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10531v1",
+      "target": "2509.04296",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10531v1",
+      "target": "2601.10531",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10531v1",
+      "target": "2506.05120",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10531v1",
+      "target": "2507.14901",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10531v1",
+      "target": "1812.03789",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10600v1",
+      "target": "2601.10600",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10600v1",
+      "target": "2501.07022",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10606v1",
+      "target": "2507.15294",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10606v1",
+      "target": "2505.20156",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10606v1",
+      "target": "2502.00654",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10606v1",
+      "target": "2601.10606",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10606v1",
+      "target": "2503.20314",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10606v1",
+      "target": "2406.18284",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10272v1",
+      "target": "2601.10272",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2404.07972",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2601.10702",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2502.12110",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2412.15204",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2410.10813",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2507.06261",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10702v1",
+      "target": "2502.14802",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2501.12948",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2411.00836",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2502.13923",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2402.03766",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2504.02546",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2303.08774",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2601.10477",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2504.09644",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2110.08733",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2507.19280",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2505.12081",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2408.00714",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2506.06122",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2402.03300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2506.22624",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2503.06520",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10477v1",
+      "target": "2505.14231",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10581v1",
+      "target": "2601.10581",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10581v1",
+      "target": "2404.11584",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10581v1",
+      "target": "2107.03374",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10581v1",
+      "target": "2409.18807",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10581v1",
+      "target": "2503.13657",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10581v1",
+      "target": "2505.06120",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2601.10567",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2504.02234",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2510.22422",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2305.02547",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "1702.03578",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "1702.03037",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2308.07201",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2403.08251",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2505.21298",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2507.07313",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2506.24119",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2405.19616",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2310.06500",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2402.08189",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2407.12344",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2211.13746",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2505.02077",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2312.06619",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "2401.11817",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10567v1",
+      "target": "1903.00742",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10521v1",
+      "target": "2510.25901",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10521v1",
+      "target": "2211.09590",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10521v1",
+      "target": "2601.10521",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10521v1",
+      "target": "2310.13039",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10628v1",
+      "target": "2601.10628",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10563v1",
+      "target": "2601.10563",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2508.10104",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2505.00702",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "1704.00675",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2510.13063",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2512.10950",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2112.05814",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2506.18890",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2001.08361",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2408.00714",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2410.12781",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "1711.05101",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2106.13228",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2010.11929",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "1709.06158",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2406.02407",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "1805.09817",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2410.17242",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2410.24207",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2408.13912",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2412.00155",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2310.01410",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2407.08447",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2601.10716",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10716v1",
+      "target": "2304.07193",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2410.04754",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2312.10997",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2503.16516",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2601.10413",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2309.10238",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2512.03994",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2402.07927",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2410.05983",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2411.06037",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2409.14879",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10413v1",
+      "target": "2406.06608",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2410.07752",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2502.13923",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2406.11303",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2403.05530",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2210.12563",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2601.03267",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2405.03690",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2412.16720",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2412.09582",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2601.10649",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2205.03983",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10649v1",
+      "target": "2507.06261",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "1802.01436",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2502.03496",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "1611.01704",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "1801.01401",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2601.10373",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2505.08281",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2308.15070",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2308.06721",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2311.13847",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2410.02640",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2305.18231",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2307.01944",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2405.15413",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2010.02502",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10373v1",
+      "target": "2310.04378",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "1604.07316",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2304.02643",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2506.10807",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2308.05737",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2307.07947",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2204.06125",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2112.05814",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2508.15038",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2201.03546",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2204.01691",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2301.12597",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2303.05499",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2306.06344",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2601.10707",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "1804.09364",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2303.07522",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2212.06817",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2004.10151",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2302.07241",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10707v1",
+      "target": "2304.07193",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10577v1",
+      "target": "2101.08418",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10577v1",
+      "target": "2601.10577",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2601.10560",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2502.04180",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2410.11782",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2506.17784",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2107.03374",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2505.19481",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2503.18891",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2410.10762",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2103.03874",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2110.14168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2305.16291",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2203.11171",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10560v1",
+      "target": "2508.06948",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10535v1",
+      "target": "2405.10300",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10535v1",
+      "target": "2411.14347",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10535v1",
+      "target": "2409.12191",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10535v1",
+      "target": "2308.12966",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10535v1",
+      "target": "2406.12793",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10535v1",
+      "target": "2601.10535",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2405.17247",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2601.10551",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2311.05332",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2303.08774",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2402.00253",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2308.12966",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10551v1",
+      "target": "2407.07844",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2402.17355",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2509.08814",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2506.01939",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2502.14739",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2506.04178",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2601.10348",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2307.08701",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2503.16385",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2508.09883",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2508.15487",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2502.06533",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2403.07974",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2412.16720",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2503.09573",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2508.02193",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2512.15745",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2411.19943",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2511.03276",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2304.12244",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2404.07965",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2310.16944",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2310.16834",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2505.11595",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2501.12948",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2509.24389",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2508.08940",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2501.19393",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2406.11802",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2503.19551",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2502.09992",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2311.07911",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10348v1",
+      "target": "2502.03387",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "2106.11810",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "1910.03088",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "2306.15700",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "2302.07753",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "2303.05760",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "2301.00493",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10554v1",
+      "target": "2601.10554",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10356v1",
+      "target": "2306.06024",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10356v1",
+      "target": "2601.10356",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10458v1",
+      "target": "2601.10458",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2504.13203",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2502.03052",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2411.11407",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2505.23793",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2402.04249",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2406.14598",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2310.06474",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2401.06373",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2507.05248",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2502.04322",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2410.05295",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2506.10047",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2410.02832",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2410.03857",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2501.18533",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2312.03853",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2405.05610",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2402.16914",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2311.17600",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2404.08676",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2601.10527",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2403.07865",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2310.06387",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2311.03191",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2307.15043",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2505.15389",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2501.12612",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2510.14276",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2409.17458",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2407.11969",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2402.16717",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2310.08419",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2404.03027",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10527v1",
+      "target": "2509.26100",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10705v1",
+      "target": "2601.10705",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10705v1",
+      "target": "1903.03934",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10462v1",
+      "target": "2601.10462",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10418v1",
+      "target": "2510.19372",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10418v1",
+      "target": "2601.10418",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2504.07052",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2404.02060",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2507.19457",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2410.17238",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2511.06449",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2511.10395",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2510.01171",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2506.13131",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2601.10657",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2510.23595",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2508.06412",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2505.24273",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2502.12110",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2510.07312",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2409.07429",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2404.18400",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2508.10751",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2502.06813",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2507.14111",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2504.00294",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2510.14150",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2512.16848",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2508.17445",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2410.05362",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2511.07327",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2509.25140",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2512.18746",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2508.12790",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2509.19349",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2410.06238",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2511.16043",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "1711.05101",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2408.00118",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2510.06189",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2511.14617",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2502.04404",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2506.15841",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2309.00071",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2504.19636",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2507.17746",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2512.23707",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2510.25992",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "1412.6980",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2507.06261",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2501.01005",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2509.04575",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2512.23236",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2509.25370",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2511.23473",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10657v1",
+      "target": "2401.10539",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10700v1",
+      "target": "2601.10700",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2601.10274",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "1803.05457",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2401.03065",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2103.03874",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2001.08361",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2110.14168",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2311.12022",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10274v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10690v1",
+      "target": "2601.10690",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2211.09419",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2405.08613",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2412.13993",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2412.01181",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2403.11302",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2601.10282",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2503.01775",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2010.08895",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2505.16058",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10282v1",
+      "target": "2411.19374",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2412.03603",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2411.11343",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2406.03520",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2505.09388",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2501.06848",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2011.13456",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2310.06114",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2505.14036",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2505.23614",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2503.02039",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "1803.07616",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2503.23368",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2510.11512",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2502.11831",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2505.21653",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2411.02385",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2508.10631",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2503.20314",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2501.09732",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2505.12705",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2501.09685",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2501.03575",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2404.08471",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2505.23656",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2106.08261",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2507.06261",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2310.00158",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2410.13720",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2503.08153",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2503.06800",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2502.13923",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2408.08252",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2506.09849",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2601.10553",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2509.21309",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2010.02502",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10553v1",
+      "target": "2309.17080",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "2003.13511",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1804.07729",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1602.04938",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1905.11946",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1611.07478",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "2601.10587",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1608.04644",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1705.07874",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1412.6572",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1607.02533",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1312.6199",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10587v1",
+      "target": "1605.07277",
+      "type": "cites"
+    },
+    {
+      "source": "2601.10460v1",
+      "target": "2601.10460",
+      "type": "cites"
+    }
+  ]
+}

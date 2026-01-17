@@ -1,0 +1,101 @@
+arXiv ID,Title,Year,Authors,Category,Has PDF,Has Fulltext
+2601.10715v1,DInf-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids,2026,6,cs.LG,Yes,Yes
+2601.10708v1,High-accuracy and dimension-free sampling with diffusions,2026,3,cs.LG,Yes,Yes
+2601.10707v1,"See Less, Drive Better: Generalizable End-to-End Autonomous Driving via Foundation Models Stochastic Patch Selection",2026,6,cs.CV,Yes,Yes
+2601.10705v1,"Distributed Perceptron under Bounded Staleness, Partial Participation, and Noisy Communication",2026,4,cs.LG,Yes,Yes
+2601.10701v1,Communication-Efficient and Privacy-Adaptable Mechanism -- a Federated Learning Scheme with Convergence Analysis,2026,2,cs.LG,Yes,Yes
+2601.10690v1,Data-driven stochastic reduced-order modeling of parametrized dynamical systems,2026,3,cs.LG,Yes,Yes
+2601.10684v1,On the origin of neural scaling laws: from random graphs to natural language,2026,3,cs.LG,Yes,Yes
+2601.10679v1,Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models,2026,2,cs.AI,Yes,Yes
+2601.10673v1,Single-Stage Huffman Encoder for ML Compression,2026,8,cs.LG,Yes,Yes
+2601.10657v1,PACEvolve: Enabling Long-Horizon Progress-Aware Consistent Evolution,2026,14,cs.NE,Yes,Yes
+2601.10641v1,Adjusted Similarity Measures and a Violation of Expectations,2026,3,stat.ME,Yes,Yes
+2601.10639v1,STEM: Scaling Transformers with Embedding Modules,2026,8,cs.LG,Yes,Yes
+2601.10630v1,Classification Imbalance as Transfer Learning,2026,2,stat.ML,Yes,Yes
+2601.10628v1,Parametric RDT approach to computational gap of symmetric binary perceptron,2026,1,stat.ML,Yes,Yes
+2601.10600v1,Procedural Fairness in Multi-Agent Bandits,2026,3,cs.MA,Yes,Yes
+2601.10591v1,ProbFM: Probabilistic Time Series Foundation Model with Uncertainty Decomposition,2026,3,cs.LG,Yes,Yes
+2601.10588v1,Searching for Quantum Effects in the Brain: A Bell-Type Test for Nonclassical Latent Representations in Autoencoders,2026,5,quant-ph,Yes,Yes
+2601.10583v1,Combinatorial Optimization Augmented Machine Learning,2026,5,cs.LG,Yes,Yes
+2601.10567v1,Generative AI collective behavior needs an interactionist paradigm,2026,10,cs.AI,Yes,Yes
+2601.10566v1,Representation-Aware Unlearning via Activation Signatures: From Suppression to Knowledge-Signature Erasure,2026,7,cs.CL,Yes,Yes
+2601.10563v1,Kolmogorov Arnold Networks and Multi-Layer Perceptrons: A Paradigm Shift in Neural Modelling,2026,6,cs.LG,Yes,Yes
+2601.10562v1,Process-Guided Concept Bottleneck Model,2026,4,cs.LG,Yes,Yes
+2601.10541v1,Mixtures of Transparent Local Models,2026,3,cs.LG,Yes,Yes
+2601.10536v1,CoGen: Creation of Reusable UI Components in Figma via Textual Commands,2026,2,cs.HC,Yes,Yes
+2601.10531v1,Coarsening Causal DAG Models,2026,3,stat.ML,Yes,Yes
+2601.10527v1,"A Safety Report on GPT-5.2, Gemini 3 Pro, Qwen3-VL, Doubao 1.8, Grok 4.1 Fast, Nano Banana Pro, and Seedream 4.5",2026,21,cs.AI,Yes,Yes
+2601.10519v1,Transformer-Based Cognitive Radio: Adaptive Modulation Strategies Using Transformer Models,2026,3,cs.LG,Yes,Yes
+2601.10512v1,SatMap: Revisiting Satellite Maps as Prior for Online HD Map Construction,2026,2,cs.CV,Yes,Yes
+2601.10498v1,Projected Microbatch Accumulation yields reference-free proximal policy updates for reinforcement learning,2026,1,cs.LG,Yes,Yes
+2601.10494v1,CROCS: A Two-Stage Clustering Framework for Behaviour-Centric Consumer Segmentation with Smart Meter Data,2026,5,stat.ML,Yes,Yes
+2601.10491v1,Communication-Efficient Federated Learning by Exploiting Spatio-Temporal Correlations of Gradients,2026,5,cs.LG,Yes,Yes
+2601.10479v1,H-EFT-VA: An Effective-Field-Theory Variational Ansatz with Provable Barren Plateau Avoidance,2026,1,quant-ph,Yes,Yes
+2601.10471v1,DeFlow: Decoupling Manifold Modeling and Value Maximization for Offline Policy Extraction,2026,1,cs.LG,Yes,Yes
+2601.10460v1,Contextual StereoSet: Stress-Testing Bias Alignment Robustness in Large Language Models,2026,2,cs.CL,Yes,Yes
+2601.10458v1,LangLasso: Interactive Cluster Descriptions through LLM Explanation,2026,4,cs.HC,Yes,Yes
+2601.10453v1,Stable Differentiable Modal Synthesis for Learning Nonlinear Dynamics,2026,4,cs.SD,Yes,Yes
+2601.10440v1,AgentGuardian: Learning Access Control Policies to Govern AI Agent Behavior,2026,6,cs.CR,Yes,Yes
+2601.10418v1,Reinforcement Learning with Multi-Step Lookahead Information Via Adaptive Batching,2026,1,cs.LG,Yes,Yes
+2601.10407v1,CS-GBA: A Critical Sample-based Gradient-guided Backdoor Attack for Offline Reinforcement Learning,2026,4,cs.LG,Yes,Yes
+2601.10403v1,Discrete Feynman-Kac Correctors,2026,8,cs.LG,Yes,Yes
+2601.10358v1,PLGC: Pseudo-Labeled Graph Condensation,2026,4,cs.LG,Yes,Yes
+2601.10356v1,EvoMorph: Counterfactual Explanations for Continuous Time-Series Extrinsic Regression Applied to Photoplethysmography,2026,5,cs.LG,Yes,Yes
+2601.10349v1,SuS: Strategy-aware Surprise for Intrinsic Exploration,2026,2,cs.LG,Yes,Yes
+2601.10348v1,Training-Trajectory-Aware Token Selection,2026,10,cs.CL,Yes,Yes
+2601.10334v1,An analytic theory of convolutional neural network inverse problems solvers,2026,4,cs.CV,Yes,Yes
+2601.10328v1,Meta Dynamic Graph for Traffic Flow Prediction,2026,6,cs.LG,Yes,Yes
+2601.10321v1,An Efficient Long-Context Ranking Architecture With Calibrated LLM Distillation: Application to Person-Job Fit,2026,3,cs.CL,Yes,Yes
+2601.10312v1,We Need a More Robust Classifier: Dual Causal Learning Empowers Domain-Incremental Time Series Classification,2026,9,cs.LG,Yes,Yes
+2601.10282v1,SPIKE: Sparse Koopman Regularization for Physics-Informed Neural Networks,2026,1,cs.LG,Yes,Yes
+2601.10274v1,Queueing-Aware Optimization of Reasoning Tokens for Accuracy-Latency Trade-offs in LLM Servers,2026,2,cs.LG,Yes,Yes
+2601.10712v1,MatchTIR: Fine-Grained Supervision for Tool-Integrated Reasoning via Bipartite Matching,2026,6,cs.CL,Yes,Yes
+2601.10702v1,Grounding Agent Memory in Contextual Intent,2026,6,cs.CL,Yes,Yes
+2601.10700v1,LIBERTy: A Causal Framework for Benchmarking Concept-Based Explanations of LLMs with Structural Counterfactuals,2026,4,cs.CL,Yes,Yes
+2601.10696v1,"The Impact of Generative AI on Architectural Conceptual Design: Performance, Creative Self-Efficacy and Cognitive Load",2026,4,cs.AI,Yes,Yes
+2601.10681v1,Structure and Diversity Aware Context Bubble Construction for Enterprise Retrieval Augmented Systems,2026,2,cs.AI,Yes,Yes
+2601.10651v1,Multi-Property Synthesis,2026,6,cs.AI,Yes,Yes
+2601.10611v1,Molmo2: Open Weights and Data for Vision-Language Models with Video Understanding and Grounding,2026,21,cs.CV,Yes,Yes
+2601.10587v1,Adversarial Evasion Attacks on Computer Vision using SHAP Values,2026,3,cs.CV,Yes,Yes
+2601.10581v1,From Single to Multi-Agent Reasoning: Advancing GeneGPT for Genomics QA,2026,3,cs.AI,Yes,Yes
+2601.10560v1,Learning Latency-Aware Orchestration for Parallel Multi-Agent Systems,2026,3,cs.MA,Yes,Yes
+2601.10543v1,Defending Large Language Models Against Jailbreak Attacks via In-Decoding Safety-Awareness Probing,2026,6,cs.AI,Yes,Yes
+2601.10524v1,Diagnosing Generalization Failures in Fine-Tuned LLMs: A Cross-Architectural Study on Phishing Detection,2026,6,cs.AI,Yes,Yes
+2601.10520v1,Breaking Up with Normatively Monolithic Agency with GRACE: A Reason-Based Neuro-Symbolic Architecture for Safe and Ethical AI Alignment,2026,5,cs.AI,Yes,Yes
+2601.10511v1,Scalable Algorithms for Approximate DNF Model Counting,2026,3,cs.DS,Yes,Yes
+2601.10496v1,"Model See, Model Do? Exposure-Aware Evaluation of Bug-vs-Fix Preference in Code LLMs",2026,5,cs.SE,Yes,Yes
+2601.10485v1,Panning for Gold: Expanding Domain-Specific Knowledge Graphs with General Knowledge,2026,7,cs.AI,Yes,Yes
+2601.10477v1,Urban Socio-Semantic Segmentation with Vision-Language Reasoning,2026,7,cs.CV,Yes,Yes
+2601.10462v1,ChartComplete: A Taxonomy-based Inclusive Chart Dataset,2026,3,cs.AI,Yes,Yes
+2601.10457v1,NSR-Boost: A Neuro-Symbolic Residual Boosting Framework for Industrial Legacy Models,2026,6,cs.AI,Yes,Yes
+2601.10436v1,Development of Ontological Knowledge Bases by Leveraging Large Language Models,2026,3,cs.IR,Yes,Yes
+2601.10421v1,Are Language Models Models?,2026,1,cs.CL,Yes,Yes
+2601.10416v1,LLMdoctor: Token-Level Flow-Guided Preference Optimization for Efficient Test-Time Alignment of Large Language Models,2026,7,cs.AI,Yes,Yes
+2601.10413v1,LADFA: A Framework of Using Large Language Models and Retrieval-Augmented Generation for Personal Data Flow Analysis in Privacy Policies,2026,4,cs.AI,Yes,Yes
+2601.10406v1,ErrEval: Error-Aware Evaluation for Question Generation through Explicit Diagnostics,2026,10,cs.AI,Yes,Yes
+2601.10402v1,Toward Ultra-Long-Horizon Agentic Science: Cognitive Accumulation for Machine Learning Engineering,2026,14,cs.AI,Yes,Yes
+2601.10398v1,LatentRefusal: Latent-Signal Refusal for Unanswerable Text-to-SQL Queries,2026,5,cs.AI,Yes,Yes
+2601.10386v1,Handling Missing Modalities in Multimodal Survival Prediction for Non-Small Cell Lung Cancer,2026,19,cs.CV,Yes,Yes
+2601.10378v1,Global Context Compression with Interleaved Vision-Text Transformation,2026,6,cs.CV,Yes,Yes
+2601.10373v1,Towards Efficient Low-rate Image Compression with Frequency-aware Diffusion Prior Refinement,2026,4,cs.CV,Yes,Yes
+2601.10343v1,OctoBench: Benchmarking Scaffold-Aware Instruction Following in Repository-Grounded Agentic Coding,2026,15,cs.CL,Yes,Yes
+2601.10342v1,C-GRASP: Clinically-Grounded Reasoning for Affective Signal Processing,2026,3,cs.AI,Yes,Yes
+2601.10338v1,Agent Skills in the Wild: An Empirical Study of Security Vulnerabilities at Scale,2026,8,cs.CR,Yes,Yes
+2601.10306v1,Evidence-Augmented Policy Optimization with Reward Co-Evolution for Long-Context Reasoning,2026,6,cs.AI,Yes,Yes
+2601.10305v1,DanQing: An Up-to-Date Large-Scale Chinese Vision-Language Pre-training Dataset,2026,13,cs.CV,Yes,Yes
+2601.10272v1,MoST: Mixing Speech and Text with Modality-Aware Mixture of Experts,2026,3,cs.CL,Yes,Yes
+2601.10716v1,WildRayZer: Self-supervised Large View Synthesis in Dynamic Environments,2026,3,cs.CV,Yes,Yes
+2601.10714v1,Alterbute: Editing Intrinsic Attributes of Objects in Images,2026,7,cs.CV,Yes,Yes
+2601.10710v1,From One-to-One to Many-to-Many: Dynamic Cross-Layer Injection for Deep Vision-Language Fusion,2026,7,cs.CV,Yes,Yes
+2601.10649v1,CURVE: A Benchmark for Cultural and Multilingual Long Video Reasoning,2026,9,cs.CV,Yes,Yes
+2601.10632v1,CoMoVi: Co-Generation of 3D Human Motions and Realistic Videos,2026,10,cs.CV,Yes,Yes
+2601.10607v1,Multi-Objective Pareto-Front Optimization for Efficient Adaptive VVC Streaming,2026,5,eess.IV,Yes,Yes
+2601.10606v1,RSATalker: Realistic Socially-Aware Talking Head Generation for Multi-Turn Conversation,2026,6,cs.CV,Yes,Yes
+2601.10592v1,Action100M: A Large-scale Video Action Dataset,2026,9,cs.CV,Yes,Yes
+2601.10577v1,Jordan-Segmentable Masks: A Topology-Aware definition for characterizing Binary Image Segmentation,2026,3,cs.CV,Yes,Yes
+2601.10554v1,DeepUrban: Interaction-Aware Trajectory Prediction and Planning for Automated Driving by Aerial Imagery,2026,2,cs.CV,Yes,Yes
+2601.10553v1,Inference-time Physics Alignment of Video Generative Models with Latent World Models,2026,10,cs.CV,Yes,Yes
+2601.10551v1,Unleashing the Capabilities of Large Vision-Language Models for Intelligent Perception of Roadside Infrastructure,2026,4,cs.CV,Yes,Yes
+2601.10537v1,Enhancing the quality of gauge images captured in smoke and haze scenes through deep learning,2026,5,cs.CV,Yes,Yes
+2601.10535v1,SVII-3D: Advancing Roadside Infrastructure Inventory with Decimeter-level 3D Localization and Comprehension from Sparse Street Imagery,2026,5,cs.CV,Yes,Yes
+2601.10521v1,BikeActions: An Open Platform and Benchmark for Cyclist-Centric VRU Action Recognition,2026,6,cs.CV,Yes,Yes
